@@ -1,0 +1,33 @@
+ACME CORP EMPLOYEE BENEFITS FAQ
+================================
+
+Q: When does health insurance coverage begin?
+A: Coverage begins on the first day of the month following your start date.
+   For example, if you start on March 10th, your coverage begins April 1st.
+
+Q: Can I add my spouse or dependants to my health plan?
+A: Yes. You may add eligible dependants during your initial enrollment window
+   (within 30 days of hire) or during the annual Open Enrollment period held
+   each November. A qualifying life event (marriage, birth, adoption) also
+   opens a 30-day Special Enrollment Period.
+
+Q: Does Acme offer a 401(k)?
+A: Yes. Employees are automatically enrolled in the Acme 401(k) plan at a 3%
+   contribution rate after 90 days of employment. Acme matches 100% of the
+   first 4% of your contribution. You are immediately vested in your own
+   contributions; the employer match vests at 25% per year over four years.
+
+Q: Is there a wellness benefit?
+A: Employees receive a $600 annual wellness reimbursement, which can be applied
+   to gym memberships, fitness equipment, mental health apps, or nutrition
+   coaching. Submit receipts through the HR portal under Benefits > Wellness.
+
+Q: What is the tuition reimbursement limit?
+A: Acme reimburses up to $5,250 per year in tuition and approved fees for
+   job-related courses at accredited institutions. Pre-approval is required
+   before enrollment; submit a Tuition Reimbursement Request via HR portal.
+
+Q: How do I access the Employee Assistance Program (EAP)?
+A: Call 1-800-ACME-EAP or visit eap.acmecorp.com. Services are free and
+   confidential and include counseling, financial advice, and legal referrals.
+   Neither your manager nor HR is notified when you use EAP services.

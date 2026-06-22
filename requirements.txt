@@ -1,0 +1,25 @@
+# cloud-rag dependencies
+#
+# CORE (stdlib only — nothing to install for the demo or tests):
+#   Python >= 3.10
+#   No third-party packages required.
+#
+# OPTIONAL — install only for the specific provider or API layer you need:
+#
+# AWS Bedrock provider:
+#   boto3>=1.34             # pip install boto3
+#
+# GCP Vertex AI provider:
+#   google-cloud-aiplatform>=1.50   # pip install google-cloud-aiplatform
+#
+# REST API layer (FastAPI):
+#   fastapi>=0.110          # pip install fastapi
+#   uvicorn[standard]>=0.29 # pip install uvicorn[standard]
+#
+# Development / testing:
+#   pytest>=8.0             # pip install pytest
+#   pytest-cov>=5.0         # pip install pytest-cov
+#
+# None of the above are imported at module-level. Cloud SDKs are imported
+# lazily, inside provider __init__ methods, and only when the explicit
+# opt-in env var is set (AWS_BEDROCK_ENABLED=true / GCP_VERTEX_ENABLED=true).
